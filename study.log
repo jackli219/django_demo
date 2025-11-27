@@ -1,0 +1,37 @@
+1,学习使用 ListView, DetailView, CreateView, UpdateView, DeleteView 等通用类视图。
+
+
+第三阶段：进阶与最佳实践
+用户认证系统
+
+使用 Django 自带的 django.contrib.auth 应用。
+
+处理用户注册、登录、登出、密码修改。
+
+使用 @login_required 装饰器保护需要登录的视图。
+
+静态文件和媒体文件
+
+配置 STATIC_URL 和 STATICFILES_DIRS 来管理 CSS，JS，图片。
+
+配置 MEDIA_URL 和 MEDIA_ROOT 来处理用户上传的文件。
+
+表单
+
+从模型创建表单：ModelForm。
+
+自定义表单验证。
+
+部署
+
+Settings 配置分离：使用 python-decouple 或 django-environ 将开发和生产环境的配置（如 SECRET_KEY, DEBUG）分开。
+
+选择部署平台：
+
+传统服务器：Nginx + Gunicorn。
+
+云平台：Heroku（最简单），PythonAnywhere，AWS，Azure 等。
+
+容器化：Docker。
+
+收集静态文件：python manage.py collectstatic。

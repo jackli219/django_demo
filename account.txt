@@ -1,0 +1,8 @@
+huahua 1234
+
+
+支持 Elasticsearch 或 PostgreSQL 搜索
+
+ ORM、模板引擎、用户认证、Admin 后台
+ SQL语言和ACID事务特性
+ MySQL  PostgreSQL  SQLite  MariaDB
